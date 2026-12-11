@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asesoría Inmobiliaria y Corretaje | Grupo Mantela</title>
+  <meta name="description" content="Asesoría inmobiliaria, corretaje, planeación, comercialización y gestión técnica de proyectos en Zapopan, Jalisco. Grupo Mantela, S.A. de C.V." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090909',
+            charcoal: '#0e0e0e',
+            alabaster: '#f5f4f0',
+            ivory: '#ffffff',
+            stonegray: '#6e6d68',
+            mutedgray: '#8e8d87',
+            darkmuted: '#9a9891'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="antialiased selection:bg-white selection:text-obsidian">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="top-navbar" class="sticky top-0 z-50 w-full bg-obsidian/92 backdrop-blur-md border-b border-white/10 text-white">
+    <div class="nav-inner max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-24 flex items-center justify-between gap-4">
+      <a href="index.html#inicio" class="flex items-center gap-3.5 group shrink-0" aria-label="Grupo Mantela Inicio">
+        <img src="logo_b.png" alt="Grupo Mantela - Logo oficial" class="h-20 sm:h-24 w-auto object-contain" />
+        <div class="hidden sm:flex flex-col leading-none">
+          <span class="text-[12px] font-semibold tracking-[0.18em] uppercase text-white">GRUPO MANTELA</span>
+          <span class="text-[9px] tracking-[0.16em] uppercase text-white/55 mt-1">INMOBILIARIA &bull; CONSTRUCCIÓN</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] text-white/75 font-normal" aria-label="Navegación principal">
+        <a href="index.html#inicio" class="hover:text-white transition-colors py-1">Inicio</a>
+        <a href="index.html#nosotros" class="hover:text-white transition-colors py-1">Nosotros</a>
+        <a href="index.html#propiedades" class="hover:text-white transition-colors py-1">Servicios Inmobiliarios</a>
+        <a href="index.html#construccion" class="hover:text-white transition-colors py-1">Construcción y Proyectos</a>
+        <a href="asesoria-inmobiliaria.html" class="text-white border-b border-white/40 py-1">Asesoría</a>
+        <a href="index.html#contacto" class="hover:text-white transition-colors py-1">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="index.html#contacto" class="inline-flex items-center gap-2 border border-white/30 hover:border-white hover:bg-white hover:text-obsidian text-white text-[11px] font-medium tracking-[0.16em] uppercase px-4 sm:px-5 py-2.5 transition-all duration-200">
+          <span>HABLEMOS</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" class="lg:hidden p-2.5 border border-white/20 text-white hover:border-white/50 transition-colors" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-anim lg:hidden bg-obsidian border-t border-white/10 px-5 py-6 space-y-4">
+      <nav class="flex flex-col space-y-3 text-sm text-white/80" aria-label="Navegación móvil">
+        <a href="index.html#inicio" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Inicio</a>
+        <a href="index.html#nosotros" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Nosotros</a>
+        <a href="index.html#propiedades" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Servicios Inmobiliarios</a>
+        <a href="index.html#construccion" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Construcción y Proyectos</a>
+        <a href="asesoria-inmobiliaria.html" class="mobile-nav-link py-2 border-b border-white/10 text-white">Asesoría</a>
+        <a href="index.html#contacto" class="mobile-nav-link py-2 hover:text-white">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ASESORÍA ==================== -->
+    <section class="relative min-h-[62vh] w-full flex items-end bg-obsidian text-white overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=2000&q=85"
+        alt="Asesoría inmobiliaria profesional"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x900/0e0e0e/8e8d87?text=ASESORIA+INMOBILIARIA';"
+        class="absolute inset-0 w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(9,9,9,0.92) 0%, rgba(9,9,9,0.68) 55%, rgba(9,9,9,0.38) 100%), linear-gradient(180deg, rgba(9,9,9,0.25) 0%, rgba(9,9,9,0.78) 100%);"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12 pt-28 pb-14">
+        <div class="max-w-3xl space-y-5">
+          <p class="hero-reveal text-[11px] sm:text-xs font-medium tracking-[0.22em] uppercase text-white/70" style="--delay: 80ms">SERVICIOS ESPECIALIZADOS</p>
+          <h1 class="hero-reveal font-editorial text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.04] tracking-[-0.02em] text-white" style="--delay: 180ms">
+            Asesoría inmobiliaria y <span class="text-white/60">corretaje.</span>
+          </h1>
+          <p class="hero-reveal text-sm sm:text-base text-white/75 max-w-2xl leading-relaxed font-light" style="--delay: 300ms">
+            Acompañamos cada decisión con claridad: planeación, comercialización y gestión técnica para comprar, vender, rentar o desarrollar con certeza.
+          </p>
+          <div class="hero-reveal pt-2 flex flex-wrap gap-3.5" style="--delay: 420ms">
+            <a href="index.html?servicio=Asesor%C3%ADa%20inmobiliaria#contacto" class="lift-hover inline-flex items-center justify-center gap-2.5 bg-white text-obsidian hover:bg-alabaster text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase px-6 py-4 transition-colors">
+              <span>SOLICITAR ASESORÍA</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="https://wa.me/523313437061?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20inmobiliaria%20de%20Grupo%20Mantela." target="_blank" rel="noopener noreferrer" class="lift-hover inline-flex items-center justify-center gap-2 border border-white/30 hover:border-white text-white text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase px-6 py-4 transition-all">
+              <span>HABLAR POR WHATSAPP</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICIOS DE ASESORÍA ==================== -->
+    <section class="bg-alabaster text-obsidian py-20 sm:py-24 lg:py-28 border-b border-black/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-4 space-y-4 reveal-item">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-stonegray">ASESORÍA INTEGRAL</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-normal leading-[1.05] tracking-[-0.02em] text-obsidian">Decisiones inmobiliarias con respaldo.</h2>
+          </div>
+          <div class="lg:col-span-8 reveal-item">
+            <p class="text-sm sm:text-[15px] leading-relaxed text-stonegray max-w-3xl">
+              En <strong class="font-semibold text-obsidian">Grupo Mantela, S.A. de C.V.</strong> brindamos asesoría inmobiliaria y corretaje con un enfoque práctico y transparente. Te ayudamos a evaluar oportunidades, definir estrategias y ejecutar operaciones con acompañamiento técnico y comercial en cada etapa.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mt-14">
+          <article class="bg-ivory border border-black/10 p-7 sm:p-8 reveal-item">
+            <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">01</p>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-obsidian mb-3">Corretaje de bienes raíces</h3>
+            <p class="text-sm leading-relaxed text-stonegray">Intermediación profesional para compra, venta y arrendamiento de propiedades residenciales, comerciales e industriales. Te acompañamos desde la búsqueda o promoción hasta el cierre.</p>
+          </article>
+
+          <article class="bg-ivory border border-black/10 p-7 sm:p-8 reveal-item">
+            <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">02</p>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-obsidian mb-3">Planeación y asesoría</h3>
+            <p class="text-sm leading-relaxed text-stonegray">Análisis de necesidades, viabilidad y estrategia para tomar decisiones informadas. Orientación clara según tu objetivo: inversión, vivienda, renta o desarrollo.</p>
+          </article>
+
+          <article class="bg-ivory border border-black/10 p-7 sm:p-8 reveal-item">
+            <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">03</p>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-obsidian mb-3">Comercialización de inmuebles</h3>
+            <p class="text-sm leading-relaxed text-stonegray">Estrategias para posicionar y promover propiedades, atraer prospectos calificados y dar seguimiento profesional hasta concretar la operación.</p>
+          </article>
+
+          <article class="bg-ivory border border-black/10 p-7 sm:p-8 reveal-item">
+            <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">04</p>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-obsidian mb-3">Gestión técnica de proyectos</h3>
+            <p class="text-sm leading-relaxed text-stonegray">Acompañamiento técnico para proyectos inmobiliarios y de construcción: revisión de alcances, coordinación y seguimiento para una ejecución ordenada y segura.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CÓMO TRABAJAMOS ==================== -->
+    <section class="bg-ivory text-obsidian py-20 sm:py-24 lg:py-28">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="max-w-2xl space-y-4 mb-12 reveal-item">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-stonegray">CÓMO TRABAJAMOS</p>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-normal leading-[1.05] tracking-[-0.02em] text-obsidian">Acompañamiento claro, paso a paso.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-black/10">
+          <div class="border-r border-b border-black/10 p-6 sm:p-7 reveal-item">
+            <span class="block text-[10px] font-medium tracking-[0.18em] text-stonegray mb-3">01</span>
+            <h3 class="font-editorial text-2xl text-obsidian mb-2">Diagnóstico</h3>
+            <p class="text-sm text-stonegray leading-relaxed">Entendemos tu objetivo, presupuesto y tiempos.</p>
+          </div>
+          <div class="border-r border-b border-black/10 p-6 sm:p-7 reveal-item">
+            <span class="block text-[10px] font-medium tracking-[0.18em] text-stonegray mb-3">02</span>
+            <h3 class="font-editorial text-2xl text-obsidian mb-2">Estrategia</h3>
+            <p class="text-sm text-stonegray leading-relaxed">Definimos la ruta comercial o técnica más adecuada.</p>
+          </div>
+          <div class="border-r border-b border-black/10 p-6 sm:p-7 reveal-item">
+            <span class="block text-[10px] font-medium tracking-[0.18em] text-stonegray mb-3">03</span>
+            <h3 class="font-editorial text-2xl text-obsidian mb-2">Gestión</h3>
+            <p class="text-sm text-stonegray leading-relaxed">Coordinamos visitas, negociación y seguimiento.</p>
+          </div>
+          <div class="border-r border-b border-black/10 p-6 sm:p-7 reveal-item">
+            <span class="block text-[10px] font-medium tracking-[0.18em] text-stonegray mb-3">04</span>
+            <h3 class="font-editorial text-2xl text-obsidian mb-2">Cierre</h3>
+            <p class="text-sm text-stonegray leading-relaxed">Te acompañamos hasta concretar con seguridad.</p>
+          </div>
+        </div>
+
+        <div class="mt-12 reveal-item">
+          <div class="bg-obsidian text-white p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div>
+              <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-white/55 mb-2">GRUPO MANTELA</p>
+              <h3 class="font-editorial text-3xl sm:text-4xl text-white">¿Necesitas asesoría para tu próxima operación?</h3>
+              <p class="text-sm text-white/70 mt-2">Te orientamos con atención directa y profesional.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="index.html?servicio=Asesor%C3%ADa%20inmobiliaria#contacto" class="inline-flex items-center justify-center gap-2.5 bg-white text-obsidian hover:bg-alabaster text-[11px] font-semibold tracking-[0.16em] uppercase px-6 py-4 transition-colors">
+                <span>CONTACTAR</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="tel:+523313437061" class="inline-flex items-center justify-center gap-2 border border-white/30 hover:border-white text-white text-[11px] font-medium tracking-[0.16em] uppercase px-6 py-4 transition-all">
+                <span>LLAMAR</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian text-white border-t border-white/10 py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+        <div class="md:col-span-5 space-y-4">
+          <a href="index.html#inicio" class="inline-flex items-center gap-3">
+            <img src="logo_b.png" alt="Grupo Mantela" class="h-20 sm:h-24 w-auto object-contain" />
+            <span class="text-xs font-semibold tracking-[0.18em] uppercase text-white">GRUPO MANTELA</span>
+          </a>
+          <p class="text-xs leading-relaxed text-white/55 max-w-sm">Servicios inmobiliarios, corretaje de bienes raíces, construcción, desarrollo y supervisión integral de obras en Jalisco.</p>
+        </div>
+
+        <div class="md:col-span-4 space-y-3 text-xs text-white/60">
+          <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-white/75">Domicilio</p>
+          <p class="leading-relaxed">Calle Arco Severo 1200, Col. Arcos de Zapopan 1ra Sección, Zapopan, Jalisco, México.</p>
+          <p class="pt-2"><span class="text-white/75 font-medium">RFC:</span> <span class="text-white/55">-</span></p>
+        </div>
+
+        <div class="md:col-span-3 md:text-right space-y-5">
+          <div class="flex md:justify-end flex-wrap items-center gap-5 text-[10px] font-semibold tracking-[0.2em] uppercase text-white/65">
+            <a href="index.html#nosotros" class="hover:text-white transition-colors">NOSOTROS</a>
+            <a href="index.html#propiedades" class="hover:text-white transition-colors">INMUEBLES</a>
+            <a href="asesoria-inmobiliaria.html" class="hover:text-white transition-colors">ASESORÍA</a>
+            <a href="index.html#contacto" class="hover:text-white transition-colors">CONTACTO</a>
+          </div>
+          <p class="text-[11px] text-white/40">&copy; 2026 Grupo Mantela, S.A. de C.V.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
+  <a
+    href="https://wa.me/523313437061?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Grupo%20Mantela."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+    title="Escríbenos por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16.02 5.32c-5.87 0-10.64 4.77-10.64 10.64 0 1.87.49 3.7 1.42 5.31l-1.51 5.52 5.65-1.48a10.58 10.58 0 0 0 5.08 1.29h.01c5.86 0 10.63-4.77 10.64-10.64 0-2.84-1.1-5.52-3.12-7.53a10.56 10.56 0 0 0-7.53-3.11zm0 19.5h-.01a8.83 8.83 0 0 1-4.5-1.23l-.32-.19-3.35.88.89-3.27-.21-.34a8.82 8.82 0 0 1-1.35-4.71c0-4.88 3.97-8.85 8.86-8.85 2.36 0 4.58.92 6.25 2.6a8.78 8.78 0 0 1 2.59 6.26c0 4.88-3.97 8.85-8.85 8.85zm4.86-6.63c-.27-.13-1.58-.78-1.83-.87-.25-.09-.43-.13-.61.13-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.13-1.13-.42-2.15-1.33-.79-.71-1.33-1.58-1.49-1.85-.16-.27-.02-.41.12-.54.12-.12.27-.32.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.47l-.52-.01c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.11 2.8.13.18 1.91 2.92 4.63 4.09.65.28 1.15.45 1.54.57.65.21 1.24.18 1.71.11.52-.08 1.58-.65 1.8-1.27.22-.62.22-1.16.16-1.27-.07-.11-.25-.18-.52-.31z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupo Mantela | Soluciones Inmobiliarias e Integrales de Construcción en Jalisco</title>
+  <meta name="description" content="Grupo Mantela, S.A. de C.V. en Zapopan, Jalisco. Inmobiliaria, corretaje de bienes raíces, construcción, desarrollo y supervisión integral de obras." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090909',
+            charcoal: '#0e0e0e',
+            alabaster: '#f5f4f0',
+            ivory: '#ffffff',
+            stonegray: '#6e6d68',
+            mutedgray: '#8e8d87',
+            darkmuted: '#9a9891'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="antialiased selection:bg-white selection:text-obsidian">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="top-navbar" class="sticky top-0 z-50 w-full bg-obsidian/92 backdrop-blur-md border-b border-white/10 text-white">
+    <div class="nav-inner max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-24 flex items-center justify-between gap-4">
+
+      <!-- Logo oficial -->
+      <a href="#inicio" class="flex items-center gap-3.5 group shrink-0" aria-label="Grupo Mantela Inicio">
+        <img src="logo_b.png" alt="Grupo Mantela - Logo oficial" class="h-20 sm:h-24 w-auto object-contain" />
+        <div class="hidden sm:flex flex-col leading-none">
+          <span class="text-[12px] font-semibold tracking-[0.18em] uppercase text-white">GRUPO MANTELA</span>
+          <span class="text-[9px] tracking-[0.16em] uppercase text-white/55 mt-1">INMOBILIARIA · CONSTRUCCIÓN</span>
+        </div>
+      </a>
+
+      <!-- Navegación desktop -->
+      <nav class="hidden lg:flex items-center gap-7 text-[13px] text-white/75 font-normal" aria-label="Navegación principal">
+        <a href="#inicio" class="hover:text-white transition-colors py-1">Inicio</a>
+        <a href="#nosotros" class="hover:text-white transition-colors py-1">Nosotros</a>
+        <a href="#propiedades" class="hover:text-white transition-colors py-1">Servicios Inmobiliarios</a>
+        <a href="#construccion" class="hover:text-white transition-colors py-1">Construcción y Proyectos</a>
+        <a href="asesoria-inmobiliaria.html" class="hover:text-white transition-colors py-1">Asesoría</a>
+        <a href="#contacto" class="hover:text-white transition-colors py-1">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contacto" class="inline-flex items-center gap-2 border border-white/30 hover:border-white hover:bg-white hover:text-obsidian text-white text-[11px] font-medium tracking-[0.16em] uppercase px-4 sm:px-5 py-2.5 transition-all duration-200">
+          <span>HABLEMOS</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" class="lg:hidden p-2.5 border border-white/20 text-white hover:border-white/50 transition-colors" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-nav-drawer" class="mobile-anim lg:hidden bg-obsidian border-t border-white/10 px-5 py-6 space-y-4">
+      <nav class="flex flex-col space-y-3 text-sm text-white/80" aria-label="Navegación móvil">
+        <a href="#inicio" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Inicio</a>
+        <a href="#nosotros" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Nosotros</a>
+        <a href="#propiedades" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Servicios Inmobiliarios</a>
+        <a href="#construccion" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Construcción y Proyectos</a>
+        <a href="asesoria-inmobiliaria.html" class="mobile-nav-link py-2 border-b border-white/10 hover:text-white">Asesoría</a>
+        <a href="#contacto" class="mobile-nav-link py-2 hover:text-white">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section id="inicio" class="relative min-h-[88vh] lg:min-h-[92vh] w-full flex items-end bg-obsidian text-white overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85"
+        alt="Residencia arquitectónica contemporánea de alta calidad en Jalisco"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/0e0e0e/8e8d87?text=GRUPO+MANTELA+%C2%B7+ARQUITECTURA';"
+        class="absolute inset-0 w-full h-full object-cover object-center scale-[1.02]"
+      />
+      <div class="absolute inset-0" style="background: linear-gradient(90deg, rgba(9,9,9,0.90) 0%, rgba(9,9,9,0.64) 52%, rgba(9,9,9,0.35) 100%), linear-gradient(180deg, rgba(9,9,9,0.35) 0%, rgba(9,9,9,0.15) 45%, rgba(9,9,9,0.86) 100%);"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12 pt-28 pb-12 sm:pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-end">
+          <div class="lg:col-span-8 space-y-6">
+            <p class="hero-reveal text-[11px] sm:text-xs font-medium tracking-[0.22em] uppercase text-white/75" style="--delay: 80ms">JALISCO &middot; M&Eacute;XICO</p>
+
+            <h1 class="hero-reveal font-editorial text-4xl sm:text-5xl md:text-6xl lg:text-[4.75rem] font-normal leading-[1.02] tracking-[-0.02em] text-white" style="--delay: 180ms">
+              Soluciones Inmobiliarias e <span class="text-white/60 font-normal">Integrales de Construcción</span> en Jalisco.
+            </h1>
+
+            <p class="hero-reveal text-sm sm:text-base md:text-[17px] text-white/75 max-w-2xl leading-relaxed font-light" style="--delay: 300ms">
+              Intermediación inmobiliaria, desarrollo y supervisión de obra con un solo equipo: desde la visión inicial hasta la entrega final.
+            </p>
+
+            <div class="hero-reveal pt-2 flex flex-wrap items-center gap-3.5" style="--delay: 420ms">
+              <a href="#propiedades" class="lift-hover inline-flex items-center justify-center gap-2.5 bg-white text-obsidian hover:bg-alabaster text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase px-6 py-4 transition-colors">
+                <span>VER INMUEBLES</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="#contacto" data-preselect-service="Construcción de vivienda" class="hero-quote-btn inline-flex items-center justify-center gap-2 bg-obsidian/75 hover:bg-obsidian border border-white/30 hover:border-white text-white text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase px-6 py-4 backdrop-blur-sm transition-all">
+                <span>COTIZAR PROYECTO</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <a href="#servicios" class="hero-reveal group w-full sm:w-80 bg-obsidian/80 hover:bg-charcoal/95 backdrop-blur-md border border-white/15 hover:border-white/35 p-5 sm:p-6 transition-all duration-300 flex items-end justify-between gap-4 lift-hover" style="--delay: 520ms">
+              <div class="space-y-2">
+                <p class="text-[10px] font-semibold tracking-[0.2em] uppercase text-white/55">EXPERIENCIA INTEGRAL</p>
+                <p class="text-xs sm:text-[13px] leading-snug text-white/90 max-w-[14rem]">Inmobiliaria, diseño, construcción y supervisión.</p>
+              </div>
+              <span aria-hidden="true" class="w-9 h-9 rounded-full border border-white/25 group-hover:border-white group-hover:bg-white group-hover:text-obsidian flex items-center justify-center shrink-0 transition-all duration-200 text-xs">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01 NOSOTROS ==================== -->
+    <section id="nosotros" class="bg-alabaster text-obsidian py-24 sm:py-28 lg:py-32 border-b border-black/10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-4 flex lg:flex-col justify-between lg:h-full">
+            <div class="space-y-6">
+              <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-stonegray">01 · NOSOTROS</p>
+              <div class="hidden lg:block w-px h-36 bg-black/15 ml-1"></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-10 reveal-item">
+            <h2 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.04] tracking-[-0.02em] text-obsidian max-w-2xl">
+              Construimos valor con una visión <span class="text-mutedgray font-normal">integral.</span>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 pt-2">
+              <p class="text-sm sm:text-[15px] leading-relaxed text-stonegray">
+                <strong class="font-semibold text-obsidian">Grupo Mantela, S.A. de C.V.</strong> es una empresa formalmente establecida en <strong class="font-semibold text-obsidian">Zapopan, Jalisco</strong>, dedicada al desarrollo de proyectos residenciales y comerciales, así como a la intermediación inmobiliaria.
+              </p>
+              <div class="space-y-6">
+                <p class="text-sm sm:text-[15px] leading-relaxed text-stonegray">
+                  Integramos conocimiento técnico, comercial y operativo para acompañar a nuestros clientes en cada etapa: identificación de oportunidades, planeación, ejecución, supervisión y comercialización.
+                </p>
+                <div class="inline-flex items-center gap-3 pt-1">
+                  <span class="w-6 h-6 rounded-full bg-obsidian text-white flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  </span>
+                  <span class="text-[10px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase text-obsidian">CERTEZA · CALIDAD · COMPROMISO</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 LO QUE HACEMOS ==================== -->
+    <section id="servicios" class="bg-obsidian text-white py-24 sm:py-28 lg:py-32">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end pb-14 lg:pb-16">
+          <div class="lg:col-span-8 space-y-4">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-white/50">02 · LO QUE HACEMOS</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.04] tracking-[-0.02em] text-white">Soluciones que cubren todo el proceso.</h2>
+          </div>
+          <div class="lg:col-span-4 lg:pb-1">
+            <p class="text-xs sm:text-sm leading-relaxed text-white/60">Un solo equipo para convertir una oportunidad inmobiliaria en un proyecto rentable, funcional y duradero.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 border-t border-l border-white/12">
+          <article data-service-target="Inmobiliaria y corretaje" data-delay="1" class="service-card reveal-item group border-r border-b border-white/12 p-7 sm:p-9 lg:p-11 min-h-[240px] sm:min-h-[270px] flex flex-col justify-between bg-obsidian hover:bg-charcoal transition-all duration-300 cursor-pointer">
+            <div class="space-y-5">
+              <span class="block text-[11px] font-medium tracking-[0.16em] text-white/40 group-hover:text-white/75 transition-colors">01</span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-normal text-white group-hover:translate-x-1 transition-transform duration-300">Inmobiliaria y corretaje</h3>
+              <p class="text-xs sm:text-sm leading-relaxed text-white/60 max-w-md">Intermediación estratégica para la compra, venta y arrendamiento de todo tipo de propiedades e inmuebles residenciales, comerciales e industriales.</p>
+            </div>
+            <div class="pt-8 flex justify-end"><span aria-hidden="true" class="w-9 h-9 rounded-full border border-white/20 group-hover:border-white group-hover:bg-white group-hover:text-obsidian flex items-center justify-center text-white/70 transition-all duration-200 text-sm">→</span></div>
+          </article>
+
+          <article data-service-target="Construcción de vivienda" data-delay="2" class="service-card reveal-item group border-r border-b border-white/12 p-7 sm:p-9 lg:p-11 min-h-[240px] sm:min-h-[270px] flex flex-col justify-between bg-obsidian hover:bg-charcoal transition-all duration-300 cursor-pointer">
+            <div class="space-y-5">
+              <span class="block text-[11px] font-medium tracking-[0.16em] text-white/40 group-hover:text-white/75 transition-colors">02</span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-normal text-white group-hover:translate-x-1 transition-transform duration-300">Construcción de vivienda</h3>
+              <p class="text-xs sm:text-sm leading-relaxed text-white/60 max-w-md">Edificación de proyectos de vivienda unifamiliar y multifamiliar con control integral de calidad, tiempo y presupuesto.</p>
+            </div>
+            <div class="pt-8 flex justify-end"><span aria-hidden="true" class="w-9 h-9 rounded-full border border-white/20 group-hover:border-white group-hover:bg-white group-hover:text-obsidian flex items-center justify-center text-white/70 transition-all duration-200 text-sm">→</span></div>
+          </article>
+
+          <article data-service-target="Desarrollo comercial" data-delay="3" class="service-card reveal-item group border-r border-b border-white/12 p-7 sm:p-9 lg:p-11 min-h-[240px] sm:min-h-[270px] flex flex-col justify-between bg-obsidian hover:bg-charcoal transition-all duration-300 cursor-pointer">
+            <div class="space-y-5">
+              <span class="block text-[11px] font-medium tracking-[0.16em] text-white/40 group-hover:text-white/75 transition-colors">03</span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-normal text-white group-hover:translate-x-1 transition-transform duration-300">Desarrollo comercial e institucional</h3>
+              <p class="text-xs sm:text-sm leading-relaxed text-white/60 max-w-md">Planeación y construcción de espacios comerciales, de servicios e institucionales con visión de largo plazo.</p>
+            </div>
+            <div class="pt-8 flex justify-end"><span aria-hidden="true" class="w-9 h-9 rounded-full border border-white/20 group-hover:border-white group-hover:bg-white group-hover:text-obsidian flex items-center justify-center text-white/70 transition-all duration-200 text-sm">→</span></div>
+          </article>
+
+          <article data-service-target="Supervisión de obra" data-delay="4" class="service-card reveal-item group border-r border-b border-white/12 p-7 sm:p-9 lg:p-11 min-h-[240px] sm:min-h-[270px] flex flex-col justify-between bg-obsidian hover:bg-charcoal transition-all duration-300 cursor-pointer">
+            <div class="space-y-5">
+              <span class="block text-[11px] font-medium tracking-[0.16em] text-white/40 group-hover:text-white/75 transition-colors">04</span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-normal text-white group-hover:translate-x-1 transition-transform duration-300">Supervisión de obra</h3>
+              <p class="text-xs sm:text-sm leading-relaxed text-white/60 max-w-md">Administración, dirección técnica y supervisión integral para asegurar la correcta ejecución de cada proyecto de construcción.</p>
+            </div>
+            <div class="pt-8 flex justify-end"><span aria-hidden="true" class="w-9 h-9 rounded-full border border-white/20 group-hover:border-white group-hover:bg-white group-hover:text-obsidian flex items-center justify-center text-white/70 transition-all duration-200 text-sm">→</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 BIENES RAÍCES / PROPIEDADES ==================== -->
+    <section id="propiedades" class="bg-ivory text-obsidian py-24 sm:py-28 lg:py-32">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12">
+          <div class="space-y-3">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-stonegray">03 · BIENES RAÍCES</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.04] tracking-[-0.02em] text-obsidian">Propiedades destacadas.</h2>
+            <p class="text-xs sm:text-sm text-stonegray max-w-xl pt-1">Catálogo de inmuebles en venta y renta. Consulta medidas, especificaciones y disponibilidad.</p>
+          </div>
+
+          <div id="property-filters" class="inline-flex items-center gap-2 self-start md:self-auto" role="group" aria-label="Filtrar propiedades por operación">
+            <button type="button" data-filter="Todos" class="filter-pill px-4 py-2 rounded-full text-xs font-medium bg-obsidian text-white transition-all cursor-pointer" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="Venta" class="filter-pill px-4 py-2 rounded-full text-xs font-medium bg-alabaster text-stonegray hover:text-obsidian border border-black/10 transition-all cursor-pointer" aria-pressed="false">Venta</button>
+            <button type="button" data-filter="Renta" class="filter-pill px-4 py-2 rounded-full text-xs font-medium bg-alabaster text-stonegray hover:text-obsidian border border-black/10 transition-all cursor-pointer" aria-pressed="false">Renta</button>
+          </div>
+        </div>
+
+        <div class="properties-carousel" aria-label="Carrusel de propiedades">
+          <button type="button" class="carousel-nav carousel-nav-prev" id="prop-prev" aria-label="Propiedad anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+
+          <div class="carousel-viewport" id="properties-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Propiedades destacadas">
+            <div id="properties-track" class="carousel-track"></div>
+          </div>
+
+          <button type="button" class="carousel-nav carousel-nav-next" id="prop-next" aria-label="Propiedad siguiente">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="properties-dots" role="tablist" aria-label="Indicadores de propiedades"></div>
+        <div class="mt-12 sm:mt-14 flex justify-center">
+          <button id="open-inventory-btn" type="button" class="lift-hover inline-flex items-center justify-center gap-2.5 bg-obsidian hover:bg-charcoal text-white text-[11px] font-semibold tracking-[0.16em] uppercase px-7 py-4 transition-colors cursor-pointer">
+            <span>CONSULTAR INVENTARIO COMPLETO</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 CONSTRUCCIÓN Y EDIFICACIÓN ==================== -->
+    <section id="construccion" class="relative py-24 sm:py-28 lg:py-32 bg-obsidian text-white overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85" alt="Proyecto arquitectónico residencial ejecutado por Grupo Mantela" onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/090909/8e8d87?text=CONSTRUCCION+Y+EDIFICACION';" class="absolute inset-0 w-full h-full object-cover object-center opacity-45" />
+      <div class="absolute inset-0" style="background: linear-gradient(95deg, rgba(9,9,9,0.92) 0%, rgba(9,9,9,0.78) 58%, rgba(9,9,9,0.52) 100%);"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="max-w-2xl space-y-7 reveal-item">
+          <div class="space-y-4">
+            <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-white/55">04 · CONSTRUCCIÓN Y EDIFICACIÓN</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.04] tracking-[-0.02em] text-white">De la idea a la <span class="text-white/55 font-normal">realidad construida.</span></h2>
+            <p class="text-xs sm:text-sm md:text-[15px] leading-relaxed text-white/70 max-w-xl">
+              Desarrollamos proyectos de <strong class="text-white/90 font-medium">vivienda unifamiliar y multifamiliar</strong>, así como <strong class="text-white/90 font-medium">espacios comerciales e institucionales</strong>, bajo una metodología rigurosa que alinea diseño, factibilidad, ejecución y control.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 border-t border-l border-white/15 bg-obsidian/65 backdrop-blur-sm">
+            <div class="border-r border-b border-white/15 p-5 sm:p-6 space-y-2">
+              <span class="block text-[10px] font-medium tracking-[0.18em] text-white/45">01</span>
+              <h3 class="font-editorial text-xl sm:text-2xl text-white">Planeación</h3>
+              <p class="text-xs text-white/60">Estrategia y factibilidad</p>
+            </div>
+            <div class="border-r border-b border-white/15 p-5 sm:p-6 space-y-2">
+              <span class="block text-[10px] font-medium tracking-[0.18em] text-white/45">02</span>
+              <h3 class="font-editorial text-xl sm:text-2xl text-white">Proyecto</h3>
+              <p class="text-xs text-white/60">Diseño y presupuesto</p>
+            </div>
+            <div class="border-r border-b border-white/15 p-5 sm:p-6 space-y-2">
+              <span class="block text-[10px] font-medium tracking-[0.18em] text-white/45">03</span>
+              <h3 class="font-editorial text-xl sm:text-2xl text-white">Ejecución</h3>
+              <p class="text-xs text-white/60">Construcción y calidad</p>
+            </div>
+            <div class="border-r border-b border-white/15 p-5 sm:p-6 space-y-2">
+              <span class="block text-[10px] font-medium tracking-[0.18em] text-white/45">04</span>
+              <h3 class="font-editorial text-xl sm:text-2xl text-white">Entrega</h3>
+              <p class="text-xs text-white/60">Supervisión y cierre</p>
+            </div>
+          </div>
+
+          <div class="pt-1">
+            <a href="#contacto" data-preselect-service="Construcción de vivienda" class="present-project-btn inline-flex items-center justify-center gap-2.5 bg-white hover:bg-alabaster text-obsidian text-[11px] font-semibold tracking-[0.16em] uppercase px-6 py-4 transition-colors">
+              <span>PRESENTAR UN PROYECTO</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 CONTACTO ==================== -->
+    <section id="contacto" class="bg-alabaster text-obsidian py-24 sm:py-28 lg:py-32">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <div class="lg:col-span-5 space-y-7 reveal-item">
+            <div class="space-y-4">
+              <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-stonegray">05 · CONTACTO</p>
+              <h2 class="font-editorial text-4xl sm:text-5xl md:text-[3.5rem] font-normal leading-[1.04] tracking-[-0.02em] text-obsidian">Hablemos de su próximo proyecto.</h2>
+              <p class="text-xs sm:text-sm leading-relaxed text-stonegray max-w-md">Compártanos sus objetivos. Nuestro equipo le contactará para entender sus necesidades y plantear el siguiente paso.</p>
+            </div>
+
+            <ul class="space-y-4 pt-2 text-xs sm:text-sm text-obsidian/85">
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-stonegray shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
+                <a href="tel:+523313437061" class="hover:underline">+52 33 1343 7061</a>
+              </li>
+              <li class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-stonegray shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+                <a href="mailto:mantelagrupo@gmail.com" class="hover:underline">mantelagrupo@gmail.com</a>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-stonegray shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                <span>Calle Arco Severo 1200, Col. Arcos de Zapopan 1ra Sección, Zapopan, Jalisco.</span>
+              </li>
+            </ul>
+
+            <!-- Mapa -->
+            <div class="pt-2">
+              <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">UBICACIÓN</p>
+              <div class="map-embed border border-black/10 bg-white">
+                <iframe
+                  title="Ubicación de Grupo Mantela en Google Maps"
+                  src="https://www.google.com/maps?q=Calle+Arco+Severo+1200,+Col.+Arcos+de+Zapopan+1ra+Secci%C3%B3n,+Zapopan,+Jalisco&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 reveal-item">
+            <form id="contact-form" class="space-y-7" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-7">
+                <div>
+                  <label for="full-name" class="block text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-1">NOMBRE *</label>
+                  <input id="full-name" name="fullName" type="text" required placeholder="Su nombre completo" class="architect-input" autocomplete="name" />
+                </div>
+                <div>
+                  <label for="phone" class="block text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-1">TELÉFONO *</label>
+                  <input id="phone" name="phone" type="tel" required placeholder="+52 33 1343 7061" class="architect-input" autocomplete="tel" />
+                </div>
+                <div>
+                  <label for="email" class="block text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-1">CORREO ELECTRÓNICO *</label>
+                  <input id="email" name="email" type="email" required placeholder="correo@ejemplo.com" class="architect-input" autocomplete="email" />
+                </div>
+                <div>
+                  <label for="service-interest" class="block text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-1">SERVICIO DE INTERÉS</label>
+                  <select id="service-interest" name="service" class="architect-input cursor-pointer">
+                    <option value="">Seleccionar</option>
+                    <option value="Inmobiliaria y corretaje">Inmobiliaria y corretaje</option>
+                    <option value="Construcción de vivienda">Construcción de vivienda</option>
+                    <option value="Desarrollo comercial">Desarrollo comercial</option>
+                    <option value="Supervisión de obra">Supervisión de obra</option>
+                    <option value="Asesoría inmobiliaria">Asesoría inmobiliaria</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="project-details" class="block text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-1">MENSAJE *</label>
+                <textarea id="project-details" name="details" rows="4" required placeholder="Cuéntenos sobre su proyecto o el inmueble que busca..." class="architect-input resize-none"></textarea>
+              </div>
+
+              <div id="form-feedback" class="hidden text-xs px-4 py-3 border" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="lift-hover w-full bg-obsidian hover:bg-charcoal text-white text-[11px] font-semibold tracking-[0.18em] uppercase py-4 px-6 inline-flex items-center justify-center gap-2.5 transition-colors cursor-pointer">
+                <span>ENVIAR SOLICITUD</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="text-[10px] text-stonegray">* Campos obligatorios. La información se utiliza únicamente para dar seguimiento a su solicitud.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian text-white border-t border-white/10 py-14 sm:py-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+        <div class="md:col-span-5 space-y-4">
+          <a href="#inicio" class="inline-flex items-center gap-3">
+            <img src="logo_b.png" alt="Grupo Mantela" class="h-20 sm:h-24 w-auto object-contain" />
+            <span class="text-xs font-semibold tracking-[0.18em] uppercase text-white">GRUPO MANTELA</span>
+          </a>
+          <p class="text-xs leading-relaxed text-white/55 max-w-sm">Servicios inmobiliarios, corretaje de bienes raíces, construcción, desarrollo y supervisión integral de obras en Jalisco.</p>
+        </div>
+
+        <div class="md:col-span-4 space-y-3 text-xs text-white/60">
+          <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-white/75">Domicilio</p>
+          <p class="leading-relaxed">Calle Arco Severo 1200, Col. Arcos de Zapopan 1ra Sección, Zapopan, Jalisco, México.</p>
+          <p class="pt-2"><span class="text-white/75 font-medium">RFC:</span> <span class="text-white/55">—</span></p>
+        </div>
+
+        <div class="md:col-span-3 md:text-right space-y-5">
+          <div class="flex md:justify-end flex-wrap items-center gap-5 text-[10px] font-semibold tracking-[0.2em] uppercase text-white/65">
+            <a href="#nosotros" class="hover:text-white transition-colors">NOSOTROS</a>
+            <a href="#propiedades" class="hover:text-white transition-colors">INMUEBLES</a>
+            <a href="asesoria-inmobiliaria.html" class="hover:text-white transition-colors">ASESORÍA</a>
+            <a href="#contacto" class="hover:text-white transition-colors">CONTACTO</a>
+          </div>
+          <p class="text-[11px] text-white/40">© 2026 Grupo Mantela, S.A. de C.V.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
+  <a
+    href="https://wa.me/523313437061?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Grupo%20Mantela."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+    title="Escríbenos por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16.02 5.32c-5.87 0-10.64 4.77-10.64 10.64 0 1.87.49 3.7 1.42 5.31l-1.51 5.52 5.65-1.48a10.58 10.58 0 0 0 5.08 1.29h.01c5.86 0 10.63-4.77 10.64-10.64 0-2.84-1.1-5.52-3.12-7.53a10.56 10.56 0 0 0-7.53-3.11zm0 19.5h-.01a8.83 8.83 0 0 1-4.5-1.23l-.32-.19-3.35.88.89-3.27-.21-.34a8.82 8.82 0 0 1-1.35-4.71c0-4.88 3.97-8.85 8.86-8.85 2.36 0 4.58.92 6.25 2.6a8.78 8.78 0 0 1 2.59 6.26c0 4.88-3.97 8.85-8.85 8.85zm4.86-6.63c-.27-.13-1.58-.78-1.83-.87-.25-.09-.43-.13-.61.13-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.13-1.13-.42-2.15-1.33-.79-.71-1.33-1.58-1.49-1.85-.16-.27-.02-.41.12-.54.12-.12.27-.32.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.47l-.52-.01c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.11 2.8.13.18 1.91 2.92 4.63 4.09.65.28 1.15.45 1.54.57.65.21 1.24.18 1.71.11.52-.08 1.58-.65 1.8-1.27.22-.62.22-1.16.16-1.27-.07-.11-.25-.18-.52-.31z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== MODAL INVENTARIO ==================== -->
+  <div id="inventory-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/80 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="inventory-modal-title">
+    <div class="modal-panel bg-ivory text-obsidian border border-black/15 max-w-xl w-full p-6 sm:p-8 space-y-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-black/10 pb-4">
+        <div>
+          <p class="text-[10px] font-semibold tracking-[0.2em] uppercase text-stonegray">PORTAFOLIO · ZAPOPAN Y GUADALAJARA</p>
+          <h3 id="inventory-modal-title" class="font-editorial text-3xl text-obsidian mt-1">Inventario completo</h3>
+        </div>
+        <button id="close-inventory-btn" type="button" class="w-9 h-9 border border-black/15 hover:border-obsidian flex items-center justify-center text-sm cursor-pointer" aria-label="Cerrar ventana de inventario">✕</button>
+      </div>
+
+      <div class="space-y-4 text-xs sm:text-sm text-stonegray">
+        <p class="leading-relaxed">Además de las propiedades destacadas, contamos con disponibilidad en residencias, locales comerciales y terrenos en zonas estratégicas de Jalisco:</p>
+        <ul class="space-y-3 border-y border-black/10 py-4 text-obsidian">
+          <li class="flex justify-between gap-4"><span class="font-medium">Torre Corporativa Puerta de Hierro (Piso 6)</span><span class="text-stonegray text-right">Arrendamiento · 310 m²</span></li>
+          <li class="flex justify-between gap-4"><span class="font-medium">Residencia Valle Real</span><span class="text-stonegray text-right">Venta · $16,200,000 MXN</span></li>
+          <li class="flex justify-between gap-4"><span class="font-medium">Local Comercial Av. Providencia</span><span class="text-stonegray text-right">Renta · $54,000 MXN / mes</span></li>
+        </ul>
+        <p class="text-[11px]">Para recibir fichas técnicas, medidas y disponibilidad actualizada, solicite información.</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 justify-end">
+        <button id="modal-secondary-close" type="button" class="px-5 py-3 border border-black/20 text-[11px] font-semibold tracking-[0.16em] uppercase text-obsidian hover:bg-alabaster cursor-pointer">CERRAR</button>
+        <a href="#contacto" id="modal-request-info" data-preselect-service="Inmobiliaria y corretaje" class="px-6 py-3 bg-obsidian text-white text-[11px] font-semibold tracking-[0.16em] uppercase hover:bg-charcoal inline-flex items-center justify-center gap-2">
+          <span>SOLICITAR INFORMACIÓN</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL DETALLE DE PROPIEDAD ==================== -->
+  <div id="property-detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/82 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="property-detail-title">
+    <div class="modal-panel bg-ivory text-obsidian border border-black/15 max-w-5xl w-full max-h-[92vh] overflow-y-auto shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+        <div class="relative bg-stone-200 min-h-[280px] lg:min-h-full">
+          <img id="property-detail-image" src="" alt="" class="w-full h-full object-cover object-center min-h-[280px] lg:min-h-[560px]" onerror="this.onerror=null;this.src='https://placehold.co/1200x900/e5e3dc/090909?text=Propiedad';" />
+          <span id="property-detail-badge" class="absolute top-4 left-4 bg-obsidian text-white text-[10px] font-semibold tracking-[0.16em] uppercase px-2.5 py-1">VENTA</span>
+        </div>
+
+        <div class="p-6 sm:p-8 lg:p-10 flex flex-col">
+          <div class="flex items-start justify-between gap-4 border-b border-black/10 pb-5">
+            <div class="space-y-3">
+              <div class="flex items-center gap-1.5 text-[10px] font-semibold tracking-[0.16em] uppercase text-stonegray">
+                <svg class="w-3.5 h-3.5 shrink-0 text-obsidian/70" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="9" r="2.5" /></svg>
+                <span id="property-detail-location"></span>
+              </div>
+              <h3 id="property-detail-title" class="font-editorial text-3xl sm:text-4xl text-obsidian leading-tight"></h3>
+              <p id="property-detail-price" class="text-base sm:text-lg font-semibold text-obsidian"></p>
+            </div>
+            <button id="close-property-detail" type="button" class="w-9 h-9 border border-black/15 hover:border-obsidian flex items-center justify-center text-sm cursor-pointer shrink-0" aria-label="Cerrar ficha de propiedad">✕</button>
+          </div>
+
+          <div class="py-6 space-y-5 flex-1">
+            <div>
+              <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-2">DESCRIPCIÓN</p>
+              <p id="property-detail-description" class="text-sm leading-relaxed text-stonegray"></p>
+            </div>
+
+            <div>
+              <p class="text-[10px] font-semibold tracking-[0.18em] uppercase text-stonegray mb-3">ESPECIFICACIONES</p>
+              <dl id="property-detail-specs" class="grid grid-cols-2 gap-x-6 gap-y-4 text-sm"></dl>
+            </div>
+          </div>
+
+          <div class="pt-5 border-t border-black/10 flex flex-col sm:flex-row gap-3 justify-end">
+            <button id="property-detail-close-secondary" type="button" class="px-5 py-3 border border-black/20 text-[11px] font-semibold tracking-[0.16em] uppercase text-obsidian hover:bg-alabaster cursor-pointer">CERRAR</button>
+            <a href="#contacto" id="property-detail-contact" data-preselect-service="Inmobiliaria y corretaje" class="px-6 py-3 bg-obsidian text-white text-[11px] font-semibold tracking-[0.16em] uppercase hover:bg-charcoal inline-flex items-center justify-center gap-2">
+              <span>SOLICITAR INFORMACIÓN</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
